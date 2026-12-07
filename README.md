@@ -1,28 +1,40 @@
-# 🌍 Global Currency Converter
+# Currency Converter 💱
 
-A sleek, responsive web application that provides real-time currency exchange rates using the Fawaz Ahmed Currency API. Built with a mobile-first approach to ensure a seamless experience on laptops and smartphones .
+A responsive currency converter built using HTML, CSS and JavaScript. It fetches currency exchange rates through a public API and allows users to convert between different currencies.
 
-## 🚀 Live Demo
-https://divyasai0629-ux.github.io/Currency-Converter/
+## Features
 
-## ✨ Features
-* **Real-Time Rates:** Fetches the latest exchange data using modern Fetch API.
-* **Mobile-First Design:** Fully responsive UI that adapts to any screen size.
-* **Flag Integration:** Automatically updates country flags based on selection.
-* **UX Optimized:** Includes a currency swap layout and error handling for connectivity issues.
+- Convert amounts between different currencies
+- Fetch exchange rates using the Fawaz Ahmed Currency API
+- Currency selection with country flags
+- Swap the selected currencies
+- Simple and responsive interface
 
-## 🛠️ Tech Stack
-* **HTML5:** Semantic structure for accessibility.
-* **CSS3:** Flexbox and Media Queries for responsive layouts.
-* **JavaScript (ES6+):** Asynchronous logic for API handling and DOM manipulation.
+## Technologies Used
 
-## 📂 Project Structure
-* `index.html` - The main entry point and UI structure.
-* `style.css` - Custom styling and responsive design rules.
-* `currency.js` - Logic for fetching data and updating the UI.
-* `countries.js` - Data object containing currency codes and country names.
+- HTML5
+- CSS3
+- JavaScript
+- Fetch API
+- Fawaz Ahmed Currency API
 
-## 📖 How to Run
-1. Clone the repository:
+## How to Run
+
+1. Clone this repository:
    ```bash
-   git clone [https://github.com/divyasai0629-ux/Currency-Converter.git](https://github.com/divyasai0629-ux/Currency-Converter.git)
+   git clone https://github.com/divyasai0629-ux/Currency-Converter.git
+   ```
+2. Open the project folder.
+3. Open `index.html` in your browser.
+4. Select currencies and enter an amount to perform a conversion.
+
+## Live Demo
+
+[Try Currency Converter](https://divyasai0629-ux.github.io/Currency-Converter/)
+
+## Learning Outcomes
+
+- Fetching data from external APIs
+- Handling asynchronous JavaScript operations
+- Working with dynamic user inputs
+- Updating the interface based on API responses
